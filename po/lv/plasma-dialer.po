@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-dialer package.
 #
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-dialer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-24 00:48+0000\n"
-"PO-Revision-Date: 2026-11-20 15:20+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -42,7 +43,7 @@ msgstr "„Plasma“ zvanīšanas ekrāns"
 #: call-screen/main.cpp:122 dialer/main.cpp:69
 #, kde-format
 msgid "© 2015-2022 KDE Community"
-msgstr "© 2015—2022 KDE kopiena"
+msgstr "© 2015–2022 KDE kopiena"
 
 #: call-screen/main.cpp:125 dialer/main.cpp:72
 #, kde-format
@@ -52,12 +53,12 @@ msgstr "Alexey Andreyev"
 #: call-screen/qml/call/ActiveCallView.qml:57
 #, kde-format
 msgid "Incoming..."
-msgstr "Ienākošs..."
+msgstr "Ienākošs zvans…"
 
 #: call-screen/qml/call/ActiveCallView.qml:60
 #, kde-format
 msgid "Calling..."
-msgstr "Zvana..."
+msgstr "Zvana…"
 
 #: call-screen/qml/call/AsymmetricAnswerSwipe.qml:103
 #, kde-format
@@ -68,7 +69,7 @@ msgstr "Velciet, lai paceltu"
 #, kde-format
 msgctxt "This is a noun"
 msgid "Call"
-msgstr "Zvanīt"
+msgstr "Zvans"
 
 #: call-screen/qml/call/CallPage.qml:57
 #, kde-format
@@ -275,7 +276,7 @@ msgstr "Zvana signāls"
 #: dialer/qml/settings/RingtoneSettingsPage.qml:80
 #, kde-format
 msgid "Select from files..."
-msgstr "Atlasīt no datnēm..."
+msgstr "Atlasīt no datnēm…"
 
 #: dialer/qml/settings/RingtoneSettingsPage.qml:101
 #, kde-format
@@ -335,7 +336,7 @@ msgstr "USSD ziņojums"
 #: dialer/qml/USSDSheet.qml:71
 #, kde-format
 msgid "Write response..."
-msgstr "Rakstīt atbildi..."
+msgstr "Rakstīt atbildi…"
 
 #: dialer/qml/USSDSheet.qml:78
 #, kde-format
