@@ -78,7 +78,7 @@ SPDX-License-Identifier: CC0-1.0
   <summary xml:lang="ka">სატელეფონო ზარების განხორციელება</summary>
   <summary xml:lang="ko">전화 걸고 받기</summary>
   <summary xml:lang="lt">Inicijuoti ir priimti telefono skambučius</summary>
-  <summary xml:lang="lv">Nosūtīt un saņemt zvanus</summary>
+  <summary xml:lang="lv">Veikt un saņemt zvanus</summary>
   <summary xml:lang="nl">Telefoonoproepen verzenden en ontvangen</summary>
   <summary xml:lang="nn">Send og ta imot telefonsamtalar</summary>
   <summary xml:lang="pa">ਫ਼ੋਨ ਕਾਲਾਂ ਕਰੋ ਤੇ ਲਵੋ</summary>
@@ -140,7 +140,7 @@ SPDX-License-Identifier: CC0-1.0
     <p xml:lang="ka">ტელეფონის აპი საშუალებას გაძლევთ ადვილად მიიღოთ და განახორციელოთ ზარები თქვენი სმარტფონიდან.</p>
     <p xml:lang="ko">전화 앱을 사용하여 스마트폰에서 통화를 걸고 받을 수 있습니다.</p>
     <p xml:lang="lt">Telefono programėlė jums leidžia lengvai inicijuoti ir priimti telefono skambučius išmaniajame telefone.</p>
-    <p xml:lang="lv">Tālruņa programma ļauj viegli nosūtīt un saņemt tālruņa zvanus savā viedtālrunī.</p>
+    <p xml:lang="lv">Tālruņa lietotne ļauj viegli veikt un saņemt tālruņa zvanus savā viedtālrunī.</p>
     <p xml:lang="nl">De toepassing Telefoon laat u gemakkelijk telefoonoproepen verzenden en ontvangen vanaf uw smartphone.</p>
     <p xml:lang="nn">Med telefonappen kan du lett ringja opp eller verta oppringd via smarttelefonen.</p>
     <p xml:lang="pa">ਫ਼ੋਨ ਐਪ ਤੁਹਾਨੂੰ ਤੁਹਾਡੇ ਸਮਾਰਟ-ਫ਼ੋਨ ਤੋਂ ਸੌਖੀ ਤਰ੍ਹਾਂ ਫ਼ੋਨ ਕਾਲਾਂ ਕਰਨ ਤੇ ਲੈਣ ਲਈ ਸਹਾਇਕ ਹੈ।</p>
@@ -391,7 +391,7 @@ SPDX-License-Identifier: CC0-1.0
       <caption xml:lang="ka">ხმოვანი ფოსტის გამოძახება</caption>
       <caption xml:lang="ko">음성 사서함 통화</caption>
       <caption xml:lang="lt">Skambinama balso paštui</caption>
-      <caption xml:lang="lv">Zvani uz balss pastu</caption>
+      <caption xml:lang="lv">Zvans uz balss pastu</caption>
       <caption xml:lang="nl">Voicemail aanroepen</caption>
       <caption xml:lang="nn">Ringjer talepost</caption>
       <caption xml:lang="pa">ਵੋਆਇਸ-ਮੇਲ ਨੂੰ ਕਾਲ ਜਾ ਰਹੀ ਹੈ</caption>
